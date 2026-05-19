@@ -1,0 +1,94 @@
+.sectionCommande {
+   padding: 4rem 8rem;
+
+   &-form {
+
+      &-card {
+
+         &-info {
+            text-align: right;
+
+            &-title {
+
+            }
+
+            &-list {
+            }
+         }
+      }
+
+      &-client {
+         margin-top: 1rem;
+
+         &-grid {
+            margin-top: 0.5rem;
+
+            &-field input {
+               border-bottom: solid 1px black;
+               border-top: none;
+               border-left: none;
+               border-right: none;
+            }
+         }
+      }
+
+      &-produits {
+         width: 100%;
+         margin-top: 1.2rem;
+
+         &-box {
+            width: 100%;
+ 
+            &-table {
+               border-collapse: collapse;
+
+               &-thead {
+                  width: 100%;
+                  background-color: violet;
+                  &-tr {
+                     width: 100%;
+                     &-th {
+                        width: 500px;
+                        padding: .5rem 2rem;
+                     }
+                  }
+               }
+
+               &-tbody {
+                  text-align: center;
+                  &-tr {
+                     &-td {
+                        &-select {
+                           padding: .4rem;
+                        }
+                        &-btn {
+                           background-color: red;
+                           padding: 0.5rem;
+                           border: none;
+                           margin: 0.5rem;
+                           cursor: pointer;
+                        }
+                     }
+                  }
+               }
+            }
+         }
+
+         &-btn {
+            cursor: pointer;
+         }
+
+         &-total {
+            &-value {
+
+            }
+         }
+      }
+
+      &-actions {
+         &-btn {
+            cursor: pointer;
+         }
+      }
+   }
+}

@@ -1,0 +1,57 @@
+
+
+.update-categories{
+  width: 100%;
+  height: 100%;
+  
+    &-form {
+      padding: 1rem;
+
+       @media (max-width: $sm) {
+        padding: 0.5rem; 
+    }
+
+        &-label {
+          display: block;
+          font-size: 1rem;
+          padding-top: .5rem;
+        }
+
+        &-input {
+          margin: .4rem 0;
+          border: solid 1px black;
+          border-radius:  .5rem;
+          padding: .5rem 1rem;
+          text-transform: none;
+          width: 100%;
+          height: 40px;
+          background-color: transparent;
+        }
+
+        &-textarea {
+          margin: .4rem 0;
+          border: solid 1px black;
+          border-radius:  .5rem;
+          padding: .5rem 1rem;
+          text-transform: none;
+          width: 100%;
+          height: 80px;
+          background-color: transparent;
+          resize: vertical;
+        }
+
+        &-btn {
+          cursor: pointer;
+          display: inline-block;
+          padding: .9rem .5rem;
+          border-radius: .5rem;
+          color: white;
+          background-color: $success;
+          font-size: 1rem;
+          border: none;
+          text-align: center;
+          width: 100%;
+          margin: 1.5rem 0;
+        }
+    }
+}

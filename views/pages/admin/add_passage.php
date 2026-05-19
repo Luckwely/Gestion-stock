@@ -1,0 +1,79 @@
+<!-- -------- main ------------  -->
+<main class="main">
+
+<?php require_once ROOT . "/views/pages/partials/header.php"; ?>
+
+<div class="produit-body">
+      <div class="produit-body-head">
+         <p class="produit-body-head-p">Informations du Client</p>
+         <a href="/?url=intermediate_commande">
+            <button class="produit-body-head-btn"></i>Retour</button>
+         </a>
+      </div>
+      
+      <div class="produit-body-list">
+            <div class="update-categories">
+               <form method="post" class="update-categories-form">
+                  
+                     <div>
+                        <label class="update-categories-form-label" for="">Nom:</label>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="text" 
+                           name="nom">
+                     </div>
+
+                     <div>
+                        <label class="update-categories-form-label" for="">Adresse</label>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="text" 
+                           name="adresse">
+                     </div>
+
+                     <div>
+                        <label class="update-categories-form-label" for="">Telephone</label>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="text" 
+                           name="phone">
+                     </div>
+
+                     <div>
+                        <label class="update-categories-form-label" for="">Email:</label>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="text" 
+                           name="email">
+                     </div>
+
+                     <div>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="hidden" 
+                           name="is_guest"
+                           value="1">
+                     </div>
+
+                     <div>
+                        <input 
+                           class="update-categories-form-input"  
+                           type="hidden" 
+                           name="id_location"
+                           value="<?= $_SESSION['user']->id_location ?>">
+                     </div>
+
+                     <button type="submit" class="update-categories-form-btn">Suivant</button>
+
+               </form>
+            </div>
+      </div>
+</div>
+
+</main>
+
+ <script src="../assets/fontawesome6/js/all.min.js"></script>
+ <script src="../assets/js/nav.js"></script>
+
+</body>
+</html>
